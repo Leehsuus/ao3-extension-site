@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Books Guide – AO3 Advanced Marker</title>
     <meta name="description"
-        content="Step-by-step guide to the My Books PRO feature in AO3 Advanced Marker: add books, log your pages, rate and review them, and see them in your Stats and Notebook.">
+        content="Step-by-step guide to the My Books PRO feature in AO3 Advanced Marker: add books, log your pages, rate and review them, read them again, and see them in your Stats and Notebook.">
     <link rel="icon" type="image/png" href="assets/brand/icon48.png">
 
     <!-- Google Fonts -->
@@ -68,7 +68,7 @@
             <h1>My <span>Books</span> Guide <span
                     style="font-size: 0.5em; vertical-align: middle; font-weight: bold; margin-left: 0.5rem;">PRO</span>
             </h1>
-            <p>Keep track of the books you read outside AO3, log your pages, rate and review them, and see them next to your fics in your Stats and Notebook.</p>
+            <p>Keep track of the books you read outside AO3, log your pages, rate and review them, read them again, and see them next to your fics in your Stats and Notebook.</p>
         </div>
     </div>
 
@@ -79,7 +79,7 @@
             <!-- Main Content -->
             <article class="guide-content">
 
-                <p><strong>My Books</strong> lets you track physical books, e-books and any other reading you do outside AO3. Search for a book, add it to your shelf, log how far you got, and give it a rating and a review when you finish. Finished books count toward your yearly reading goal, together with your fics.</p>
+                <p><strong>My Books</strong> lets you track physical books, e-books and any other reading you do outside AO3. Search for a book, add it to your shelf, log how far you got, and give it a rating and a review when you finish. If you read it again later, every reading is kept on the same book. Finished books count toward your yearly reading goal, together with your fics.</p>
 
                 <div class="callout callout-info">
                     <div class="callout-icon">ℹ️</div>
@@ -97,17 +97,17 @@
                     </div>
 
                     <p>Open the extension's Options Page and go to <strong>Stats Settings</strong> in the sidebar. Make sure <strong>"Enable Reading Tracking"</strong> is on — My Books records your reading there.</p>
-                    <p>Then go to <strong>My Books</strong> in the sidebar and turn on the <strong>"Enable Books Module"</strong> switch. It saves right away; there's no need to click Save Settings.</p>
+                    <p>Then go to <strong>My Books</strong> in the sidebar and turn on the <strong>"Enable My Books"</strong> switch at the top of the page. It saves right away; there's no need to click Save Settings.</p>
                     <figure class="figure">
-                        <img src="assets/my-books/enableBooksModule.png" alt="The Enable Books Module switch on the My Books page">
-                        <figcaption>Figure 1 — Turning on the Books module in the Options page.</figcaption>
+                        <img src="assets/my-books/enableBooksModule.png" alt="The Enable My Books switch at the top of the My Books page">
+                        <figcaption>Figure 1 — Turning on My Books in the Options page.</figcaption>
                     </figure>
 
                     <div class="callout callout-tip">
                         <div class="callout-icon">💡</div>
                         <div class="callout-body">
                             <strong>Seeing a message instead of your books?</strong>
-                            <p>If the page says <em>"Enable Reading Stats first to use the Books module"</em>, turn on <strong>"Enable Reading Tracking"</strong> in Stats Settings and come back.</p>
+                            <p>If the page says <em>"Turn on reading tracking first to use the Books module"</em>, turn on <strong>"Enable Reading Tracking"</strong> in Stats Settings and come back.</p>
                         </div>
                     </div>
                 </div>
@@ -121,7 +121,7 @@
                         <h2>Adding a Book</h2>
                     </div>
 
-                    <p>In the <strong>Add a Book</strong> box, type the book's title, its author, or both, and press Enter or click the search icon. The results show the cover, the author and the number of pages.</p>
+                    <p>In the search box below the switch (<em>"Add a book: search by title or author…"</em>), type the book's title, its author, or both, and press Enter or click the search icon. The results show up right under the box, with the cover, the author and the number of pages. To close them, click the <strong>×</strong> next to the search icon; what you typed stays in the box.</p>
                     <p>Each result has three buttons. Pick the one that matches where you are with the book:</p>
                     <ul>
                         <li><strong>Open book icon — Reading:</strong> you're reading it now. You can log your pages right away.</li>
@@ -129,15 +129,15 @@
                         <li><strong>Check icon — Finished:</strong> you've already read it. It counts toward your yearly goal on the day you add it (you can change the date later).</li>
                     </ul>
                     <figure class="figure">
-                        <img src="assets/my-books/searchResults.png" alt="Book search results with the Reading, Not started and Finished buttons">
-                        <figcaption>Figure 2 — Search results with the three buttons to add a book.</figcaption>
+                        <img src="assets/my-books/searchResults.png" alt="Book search results with the Reading, Not started and Finished buttons, and the × that closes them">
+                        <figcaption>Figure 2 — Search results with the three buttons to add a book, and the × that closes the results.</figcaption>
                     </figure>
 
                     <div class="callout callout-tip">
                         <div class="callout-icon">💡</div>
                         <div class="callout-body">
                             <strong>Search tips</strong>
-                            <p>Every word you type has to appear in the title or the author's name, so a short search like <em>"title author"</em> works best. Books come from the free Open Library catalog, so some books — especially non-English editions — may be missing. If a book is already in your Reading or Not started list, the extension lets you know instead of adding it twice.</p>
+                            <p>Every word you type has to appear in the title or the author's name, so a short search like <em>"title author"</em> works best. Books come from the free Open Library catalog, so some books — especially non-English editions — may be missing. If a book is already in your Reading or Not started list, the extension lets you know instead of adding it twice. If you've already finished it, see <a href="#reading-again">Reading a Book Again</a>.</p>
                         </div>
                     </div>
                 </div>
@@ -152,10 +152,10 @@
                     </div>
 
                     <p>Your books are listed under <strong>My Books</strong>, split into tabs: <strong>Reading</strong>, <strong>Not started</strong>, <strong>Finished</strong> and <strong>All</strong>. The page always opens on Reading, and the most recently added books come first.</p>
-                    <p>Each book shows its cover and a label with its current status. Books without a cover get a plain cover with their title written on it.</p>
+                    <p>Each book shows its cover and a label with its current status. Books without a cover get a plain cover with their title written on it. When you have a lot of books, the list scrolls inside its own box, so the tabs stay in view.</p>
                     <ul>
                         <li><strong>Start reading:</strong> on a Not started book, click the play button to move it to Reading.</li>
-                        <li><strong>Remove a book:</strong> click the <strong>×</strong> on the book and confirm. This also removes the pages you logged for it from your Stats.</li>
+                        <li><strong>Remove a book:</strong> click the <strong>×</strong> on the book and confirm. This also removes the pages you logged for it from your Stats. If you read the book more than once, all its readings are removed too.</li>
                     </ul>
                     <figure class="figure">
                         <img src="assets/my-books/myBooksTabs.png" alt="The My Books list with the Reading, Not started, Finished and All tabs">
@@ -209,6 +209,7 @@
                         <li><strong>Review it:</strong> click the pencil next to the stars, write your thoughts, then click anywhere outside the box to save.</li>
                         <li><strong>Fix the date:</strong> change the <strong>"Read on"</strong> date if you finished it on another day. Your Stats follow the new date.</li>
                     </ul>
+                    <p>If you've read the book more than once, the stars, the pencil and the date on the book are for your latest reading. The older ones are in the book's <strong>Readings</strong> list (see the next section).</p>
                     <figure class="figure">
                         <img src="assets/my-books/finishedBook.png" alt="A finished book with star rating, review button and Read on date">
                         <figcaption>Figure 5 — A finished book with its rating, review and read date.</figcaption>
@@ -218,14 +219,64 @@
                 <hr class="section-divider">
 
                 <!-- Section 6 -->
-                <div class="guide-section" id="stats-notebook">
+                <div class="guide-section" id="reading-again">
                     <div class="section-title">
                         <div class="section-num">6</div>
+                        <h2>Reading a Book Again</h2>
+                    </div>
+
+                    <p>Re-reading a favorite? You don't need to add the book a second time. All your readings stay on the same book, each with its own date, rating and review, and <strong>every time you finish it, it counts toward your yearly goal</strong>.</p>
+
+                    <h3>Starting a re-read</h3>
+                    <ol>
+                        <li>Open the <strong>Finished</strong> tab.</li>
+                        <li>Click the <strong>Read again</strong> button (the two arrows) on the book.</li>
+                        <li>Confirm. The book goes back to <strong>Reading</strong> from page 0. Your previous reading, rating and review stay saved.</li>
+                    </ol>
+                    <figure class="figure">
+                        <img src="assets/my-books/readAgainButton.png" alt="The Read again button on a finished book">
+                        <figcaption>Figure 6 — The Read again button on a finished book.</figcaption>
+                    </figure>
+
+                    <h3>While you re-read</h3>
+                    <p>The book shows a <strong>Re-read #2</strong> label (#3 the next time, and so on). Log your pages just like the first time (see <a href="#logging-progress">Logging Your Progress</a>).</p>
+                    <p>Changed your mind? Click the <strong>Cancel re-read</strong> button (the curved arrow) and confirm. The book goes back to Finished with your previous reading, and any pages you logged during this re-read are removed from your Stats.</p>
+                    <figure class="figure">
+                        <img src="assets/my-books/rereadInProgress.png" alt="A book being re-read, with the Re-read #2 label and the Cancel re-read button">
+                        <figcaption>Figure 7 — A book being read for the second time.</figcaption>
+                    </figure>
+
+                    <h3>Finishing it again</h3>
+                    <p>Click the <strong>check</strong> button as usual and confirm. The book counts toward your yearly goal again and moves back to Finished, with empty stars: rate and review this reading the same way as the first time.</p>
+
+                    <h3>All your readings</h3>
+                    <p>A book you've finished more than once shows a <strong>Read 2×</strong> label (or 3×, 4×…) and a <strong>Readings</strong> list under it. Click <strong>Readings</strong> to open it. Each reading shows its number, its <strong>"Read on"</strong> date (you can change it), its stars and its review. Your latest reading is marked <em>latest</em>. The list shows two readings at a time and scrolls when there are more.</p>
+                    <p>To remove one older reading, click the <strong>×</strong> next to it and confirm. Only that reading is removed, and it no longer counts toward your yearly goal. To remove every reading, remove the book itself.</p>
+                    <figure class="figure">
+                        <img src="assets/my-books/readingsList.png" alt="The Readings list of a book read twice, with each reading's date, stars and review">
+                        <figcaption>Figure 8 — The Readings list of a book you've read twice.</figcaption>
+                    </figure>
+
+                    <div class="callout callout-tip">
+                        <div class="callout-icon">💡</div>
+                        <div class="callout-body">
+                            <strong>Searching for a book you've already finished</strong>
+                            <p>The extension uses the book you already have instead of adding a copy. The <strong>Reading</strong> button asks if you want to read it again. The <strong>Finished</strong> button asks if you want to add another reading finished today. The <strong>Not started</strong> button reminds you to use <strong>Read again</strong> on the book.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <hr class="section-divider">
+
+                <!-- Section 7 -->
+                <div class="guide-section" id="stats-notebook">
+                    <div class="section-title">
+                        <div class="section-num">7</div>
                         <h2>Books in Your Stats and Notebook</h2>
                     </div>
 
                     <h3>Yearly goal and streak</h3>
-                    <p>Each finished book counts as <strong>one book</strong> toward your yearly goal. Fics keep counting the way they always did: your words read are turned into books using your <em>Words per "Book"</em> setting. Both add up to the same goal.</p>
+                    <p>Each finished book counts as <strong>one book</strong> toward your yearly goal, and so does each re-read you finish. Fics keep counting the way they always did: your words read are turned into books using your <em>Words per "Book"</em> setting. Both add up to the same goal.</p>
                     <p>Any day you log pages of a book also counts toward your reading streak, just like reading a fic chapter.</p>
 
                     <h3>The Books tab in Stats</h3>
@@ -236,16 +287,17 @@
                         <li><strong>5-Star Books Hall of Fame:</strong> every book you rated five stars.</li>
                         <li><strong>Detailed History:</strong> every page you logged and every book you finished.</li>
                     </ul>
+                    <p>A book you read twice in the same year still counts once in Most Read Authors and Most Read Genres. It's in the Hall of Fame of a year if you gave five stars to a reading you finished that year.</p>
                     <figure class="figure">
                         <img src="assets/my-books/statsBooksTab.png" alt="The Books tab in the Stats dashboard">
-                        <figcaption>Figure 6 — The Books tab in your Stats.</figcaption>
+                        <figcaption>Figure 9 — The Books tab in your Stats.</figcaption>
                     </figure>
 
                     <h3>Book reviews in My Notebook</h3>
-                    <p>Your book reviews show up in <strong>My Notebook</strong> next to your fic reviews. Use the <strong>All</strong>, <strong>Fics</strong> and <strong>Books</strong> filters at the top to see one kind at a time. Deleting a book review there only clears the review and rating — the book stays on your shelf.</p>
+                    <p>Your book reviews show up in <strong>My Notebook</strong> next to your fic reviews. Use the <strong>All</strong>, <strong>Fics</strong> and <strong>Books</strong> filters at the top to see one kind at a time. If you reviewed a book in more than one reading, each review appears separately, labeled <em>Reading #1</em>, <em>Reading #2</em> and so on. Deleting a book review there only clears that review: your rating stays, and so does the book.</p>
                     <figure class="figure">
                         <img src="assets/my-books/notebookBooksFilter.png" alt="My Notebook filtered to show book reviews">
-                        <figcaption>Figure 7 — Book reviews in My Notebook.</figcaption>
+                        <figcaption>Figure 10 — Book reviews in My Notebook.</figcaption>
                     </figure>
 
                     <div class="callout callout-tip">
@@ -268,7 +320,8 @@
                     <li><a href="#your-shelf">3. Your Shelf</a></li>
                     <li><a href="#logging-progress">4. Logging Your Progress</a></li>
                     <li><a href="#finishing">5. Finishing, Rating and Reviewing</a></li>
-                    <li><a href="#stats-notebook">6. Books in Your Stats and Notebook</a></li>
+                    <li><a href="#reading-again">6. Reading a Book Again</a></li>
+                    <li><a href="#stats-notebook">7. Books in Your Stats and Notebook</a></li>
                 </ul>
             </aside>
 
