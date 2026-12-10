@@ -9,7 +9,7 @@
 
     <!-- SEO Meta Tags -->
     <meta name="description"
-        content="Privacy Policy for Advanced Marker, an unofficial browser extension for Archive of Our Own. Read about our privacy practices, data handling, and Google Drive integration.">
+        content="Privacy Policy for Advanced Marker, an unofficial browser extension for Archive of Our Own. What data it keeps, how the optional Google Drive backup works, and how to delete your data.">
     <meta name="robots" content="index, follow">
 
     <!-- Google Fonts -->
@@ -64,67 +64,125 @@
     <!-- Main Content -->
     <main class="container">
         <h1>Privacy Policy</h1>
-        <span class="last-updated">Last updated: May 30, 2026</span>
+        <span class="last-updated">Last updated: December 10, 2026</span>
 
-        <p>This Privacy Policy outlines how the <strong>Advanced Marker</strong> browser extension handles your
-            data. We are committed to transparency and the security of your information.</p>
+        <p>This Privacy Policy explains what data the <strong>Advanced Marker</strong> browser extension handles, where
+            it is kept, which outside services it talks to, and how you can delete it.</p>
 
         <div class="highlight-card">
-            <h3>Key Privacy Statement</h3>
-            <p>Advanced Marker is built with a <strong>privacy-first approach</strong>. We do not operate external
-                databases, tracking servers, or analytics. Your fanfiction reading data is entirely yours.</p>
+            <h3>In short</h3>
+            <p>Your reading data stays in your browser. If you choose to connect a Google account, it is used only to
+                save and restore a backup in a private app folder in your own Google Drive. The developer never
+                receives your reading data or your Google data, and nothing is sold, shared, or used for ads or
+                analytics.</p>
         </div>
 
-        <h2>1. Data Collection and Usage</h2>
-        <p>The extension collects and stores reading-related details to provide its core functionality. Specifically:
-        </p>
+        <h2>1. Who we are</h2>
+        <p>Advanced Marker is an unofficial browser extension for Archive of Our Own (AO3), made by an independent
+            developer. It is not affiliated with the Organization for Transformative Works. You can reach the developer
+            at <a href="mailto:ao3advancedmarker@gmail.com">ao3advancedmarker@gmail.com</a>.</p>
+
+        <h2>2. Data stored in your browser</h2>
+        <p>To work, the extension saves the following in your browser:</p>
         <ul>
-            <li><strong>Reading Progress:</strong> Chapter numbers, progress percentage, and timestamps of works read on
-                Archive of Our Own.</li>
-            <li><strong>Want to Read Queue:</strong> A list of bookmarked works marked for later reading.</li>
-            <li><strong>Highlights and Notes:</strong> Excerpts of text you select and notes you write for reference.
-            </li>
-            <li><strong>Settings:</strong> User preferences, custom marker colors, and display options.</li>
+            <li>The reading status you set on works (such as Read or Do Not Read) and the last chapter you read.</li>
+            <li>Ratings and reviews you write.</li>
+            <li>The works you left kudos on, if kudos tracking is on.</li>
+            <li>Text highlights and notes.</li>
+            <li>Lists, such as your Want to Read queue and bookmark groups.</li>
+            <li>Reading statistics (words, chapters, and works read over time).</li>
+            <li>Books you add to your book catalog.</li>
+            <li>Your settings, such as colors and display options.</li>
         </ul>
-        <p>All of this data is stored <strong>locally</strong> in your browser's local storage or extension-specific
-            storage API.</p>
+        <p>This data is kept in the extension's local storage on your device. It is not sent to the developer.</p>
 
-        <h2>2. No Server-Side Storage</h2>
-        <p>We do not collect, share, or sell your reading history, personal information, or statistics. There are no
-            central servers running this extension. We cannot access your bookmarks or notes.</p>
-
-        <h2>3. Google Drive Synchronization (Optional)</h2>
-        <p>To enable cross-device backup and synchronization, you may optionally choose to connect your Google Drive
-            account. If enabled:</p>
+        <h2>3. Google account data (optional)</h2>
+        <p>Connecting a Google account is optional and is only used for backup. When you connect, the extension asks
+            Google for two scopes:</p>
         <ul>
-            <li><strong>Limited Scope:</strong> The extension requests permissions for the <code>drive.appdata</code>
-                scope. This is a secure, isolated folder reserved exclusively for this extension.</li>
-            <li><strong>Access Limitations:</strong> Advanced Marker cannot read, write, modify, or delete any other
-                files or folders in your Google Drive. It is restricted strictly to its own settings and history backup
-                files.</li>
-            <li><strong>Direct Connection:</strong> Synchronization occurs directly between your browser extension and
-                the Google API. No third-party servers or middleware intercept this connection.</li>
+            <li><strong><code>email</code></strong>: your email address is used only to show which Google account is
+                connected. It is stored in your browser and is not included in the backup.</li>
+            <li><strong><code>drive.appdata</code></strong>: used only to save and restore your backup as files in the
+                private application data folder that Google Drive keeps for this app in your own Drive. This folder is
+                hidden from your regular Drive files. The extension cannot see, open, or change any other file in your
+                Drive.</li>
+        </ul>
+        <p>The backup contains the data listed in section 2. Sign-in tokens, your email address, and other
+            device-only details are left out of it. The backup goes directly from your browser to Google Drive; it does
+            not pass through any server of ours.</p>
+
+        <h2>4. How sign-in works</h2>
+        <p>Google sign-in uses OAuth 2.0 with PKCE. To turn the authorization code from Google into an access token,
+            and later to renew that token, the extension sends the request to a small server run by this project (a
+            Cloudflare Worker at <code>ao3advancedmarker.com/api</code>). This server holds the app's client secret,
+            which cannot be kept safely inside a browser extension. It forwards the request to Google and passes
+            Google's answer back to your browser. It does not store or log your tokens or any of your data.</p>
+        <p>Your access and refresh tokens are then stored only in your browser.</p>
+
+        <h2>5. Other services</h2>
+        <ul>
+            <li><strong>Archive of Our Own:</strong> if you turn on bookmark sync, marking a work as read or adding it
+                to your Want to Read queue creates or updates the matching bookmark on archiveofourown.org, using your
+                existing AO3 session, just as if you did it there yourself. With infinite scroll on, the extension
+                loads the next page of the AO3 listing you are viewing as you scroll.</li>
+            <li><strong>Book search (Open Library):</strong> when you search for a book, the search term goes through
+                the same project server to <a href="https://openlibrary.org" target="_blank"
+                    rel="noopener">Open Library</a>. Your IP address is used briefly to limit how many searches can be
+                made per minute, and results are cached by search term. No account or personal data is sent.</li>
+            <li><strong>PRO license (Gumroad):</strong> when you activate PRO, the extension checks the license key
+                directly with Gumroad's API. Only the license key is sent.</li>
+            <li><strong>Fonts (Google Fonts):</strong> the yearly recap page (Wrapped) loads its fonts from Google
+                Fonts. No personal data is sent.</li>
+            <li><strong>Preview images (jsDelivr):</strong> in version 16.0, some preview images are loaded from
+                this website through the jsDelivr CDN, only when you open them. No personal data is sent. This was
+                removed in version 16.1.</li>
+            <li><strong>JSONBin (optional):</strong> if you choose JSONBin as your backup instead of Google Drive, your
+                data is saved to your own JSONBin account using the key you provide. The developer has no access to
+                it.</li>
         </ul>
 
-        <h2>4. Account Credentials & Security</h2>
-        <p>The extension does not request or store sensitive credentials. When connecting to Google Drive,
-            authentication is conducted securely via OAuth 2.0 PKCE. Access tokens are kept within the extension's
-            local, sandboxed environment.</p>
+        <h2>6. What we don't do</h2>
+        <ul>
+            <li>We don't sell your data.</li>
+            <li>We don't share your data with anyone.</li>
+            <li>We don't show ads.</li>
+            <li>We don't use analytics or tracking.</li>
+            <li>We don't use Google user data for anything other than the backup you asked for.</li>
+        </ul>
 
-        <h2>5. Compliance with Google API Limited Use Policy</h2>
+        <h2>7. Google API Services User Data Policy (Limited Use)</h2>
         <p>Advanced Marker's use and transfer of information received from Google APIs to any other app will adhere
-            to the <a href="https://developers.google.com/terms/api-services-user-data-policy#key-requirements"
-                target="_blank" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use
-            requirements. We do not transfer this data to any external parties under any circumstances.</p>
+            to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank"
+                rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements. Google
+            user data is used only to provide the backup feature described above. It is not transferred to anyone, not
+            used for advertising, and not read by any person.</p>
 
-        <h2>6. Changes to this Policy</h2>
-        <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page and reflected in
-            the "Last updated" date above.</p>
+        <h2>8. How to delete your data</h2>
+        <ul>
+            <li><strong>Disconnect Google:</strong> in the extension's Options page, disconnect your Google account.
+                This revokes the extension's access token with Google and removes the tokens and email from your
+                browser.</li>
+            <li><strong>Remove access in your Google account:</strong> you can also remove Advanced Marker's access at
+                <a href="https://myaccount.google.com/permissions" target="_blank"
+                    rel="noopener">myaccount.google.com/permissions</a>.</li>
+            <li><strong>Delete the backup in Google Drive:</strong> in Google Drive on the web, open Settings, then
+                Manage apps, find Advanced Marker, open Options and choose "Delete hidden app data".</li>
+            <li><strong>Delete local data:</strong> uninstalling the extension deletes all data it stored in your
+                browser.</li>
+        </ul>
 
-        <h2>7. Contact</h2>
-        <p>If you have any questions or feedback regarding this policy or the extension's security practices, please
-            open an issue on our <a href="https://github.com/Leehsuus/leehsuus.github.io" target="_blank"
-                rel="noopener">GitHub Repository</a>.</p>
+        <h2>9. Data retention</h2>
+        <p>Local data stays in your browser until you delete it or uninstall the extension. The Google Drive backup
+            stays in your Drive until you delete it as described above. The developer does not keep a copy of any of
+            it.</p>
+
+        <h2>10. Changes to this policy</h2>
+        <p>If this policy changes, the new version will be posted on this page with a new "Last updated" date.
+            Important changes will also be listed in the <a href="releases.html">release notes</a>.</p>
+
+        <h2>11. Contact</h2>
+        <p>For questions about this policy or your data, email
+            <a href="mailto:ao3advancedmarker@gmail.com">ao3advancedmarker@gmail.com</a>.</p>
     </main>
 
     <!-- Footer -->
