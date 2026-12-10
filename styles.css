@@ -803,6 +803,56 @@ nav a.active {
     filter: blur(20px);
 }
 
+/* --- GOOGLE ACCOUNT USAGE SECTION --- */
+.google-account-section {
+    padding: 6rem 0;
+    border-top: 1px solid var(--border);
+}
+
+.google-account-section .section-header {
+    margin-bottom: 2.5rem;
+}
+
+.google-account-card {
+    max-width: 760px;
+    margin: 0 auto;
+    background-color: var(--card-bg-solid);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--primary);
+    border-radius: 0.5rem;
+    padding: 1.5rem 2rem;
+    box-shadow: var(--shadow-md);
+}
+
+.google-account-card p {
+    margin-bottom: 1rem;
+    color: var(--text);
+}
+
+.google-account-card p:last-child {
+    margin-bottom: 0;
+}
+
+.google-account-card ul {
+    padding-left: 1.25rem;
+    margin-bottom: 1rem;
+}
+
+.google-account-card li {
+    margin-bottom: 0.5rem;
+    color: var(--text);
+}
+
+@media (max-width: 768px) {
+    .google-account-section {
+        padding: 4rem 0;
+    }
+
+    .google-account-card {
+        padding: 1.25rem;
+    }
+}
+
 /* --- COMMUNITY & REVIEWS SECTION --- */
 .community-section {
     padding: 6rem 0;
